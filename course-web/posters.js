@@ -1,0 +1,1 @@
+const filmPosters={"流浪地球": "/posters/The_Wandering_Earth.jpg", "哪吒之魔童降世": "/posters/Ne_Zha_(2019_film).jpg", "长安三万里": "/posters/Changan_(film).jpg", "星际穿越": "/posters/Interstellar_(film).jpg", "寻梦环游记": "/posters/Coco_(2017_film).jpg", "千与千寻": "/posters/Spirited_Away.jpg", "你的名字。": "/posters/Your_Name.jpg", "疯狂动物城": "/posters/Zootopia.jpg"};
