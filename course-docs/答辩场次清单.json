@@ -1,0 +1,134 @@
+[
+  {
+    "title": "流浪地球",
+    "movieId": "2131946442778247169",
+    "screeningId": "2133355772438159361",
+    "hall": "精品影厅1",
+    "startTime": "2026-12-25T18:00:00+08:00",
+    "price": "39.90",
+    "status": "ON_SALE",
+    "canPurchase": true,
+    "availableSeats": 32
+  },
+  {
+    "title": "哪吒之魔童降世",
+    "movieId": "2131946443101208577",
+    "screeningId": "2133355773050527746",
+    "hall": "精品影厅2",
+    "startTime": "2026-12-25T18:00:00+08:00",
+    "price": "39.90",
+    "status": "ON_SALE",
+    "canPurchase": true,
+    "availableSeats": 32
+  },
+  {
+    "title": "长安三万里",
+    "movieId": "2131946443294146561",
+    "screeningId": "2133355773444792322",
+    "hall": "精品影厅1",
+    "startTime": "2026-12-25T22:00:00+08:00",
+    "price": "39.90",
+    "status": "ON_SALE",
+    "canPurchase": true,
+    "availableSeats": 32
+  },
+  {
+    "title": "星际穿越",
+    "movieId": "2131946443491278850",
+    "screeningId": "2133355773969080322",
+    "hall": "精品影厅2",
+    "startTime": "2026-12-25T22:00:00+08:00",
+    "price": "39.90",
+    "status": "ON_SALE",
+    "canPurchase": true,
+    "availableSeats": 32
+  },
+  {
+    "title": "流浪地球",
+    "movieId": "2131946442778247169",
+    "screeningId": "2133355774350761986",
+    "hall": "精品影厅1",
+    "startTime": "2026-12-26T10:00:00+08:00",
+    "price": "39.90",
+    "status": "ON_SALE",
+    "canPurchase": true,
+    "availableSeats": 32
+  },
+  {
+    "title": "哪吒之魔童降世",
+    "movieId": "2131946443101208577",
+    "screeningId": "2133355774820524034",
+    "hall": "精品影厅2",
+    "startTime": "2026-12-26T10:00:00+08:00",
+    "price": "39.90",
+    "status": "ON_SALE",
+    "canPurchase": true,
+    "availableSeats": 32
+  },
+  {
+    "title": "长安三万里",
+    "movieId": "2131946443294146561",
+    "screeningId": "2133355775206400002",
+    "hall": "精品影厅1",
+    "startTime": "2026-12-26T14:00:00+08:00",
+    "price": "39.90",
+    "status": "ON_SALE",
+    "canPurchase": true,
+    "availableSeats": 32
+  },
+  {
+    "title": "星际穿越",
+    "movieId": "2131946443491278850",
+    "screeningId": "2133355775604858881",
+    "hall": "精品影厅2",
+    "startTime": "2026-12-26T14:00:00+08:00",
+    "price": "39.90",
+    "status": "ON_SALE",
+    "canPurchase": true,
+    "availableSeats": 32
+  },
+  {
+    "title": "寻梦环游记",
+    "movieId": "2131946443688411137",
+    "screeningId": "2133355775936208897",
+    "hall": "精品影厅1",
+    "startTime": "2026-12-26T18:00:00+08:00",
+    "price": "39.90",
+    "status": "ON_SALE",
+    "canPurchase": true,
+    "availableSeats": 32
+  },
+  {
+    "title": "千与千寻",
+    "movieId": "2131946443948457985",
+    "screeningId": "2133355776263364610",
+    "hall": "精品影厅2",
+    "startTime": "2026-12-26T18:00:00+08:00",
+    "price": "39.90",
+    "status": "ON_SALE",
+    "canPurchase": true,
+    "availableSeats": 32
+  },
+  {
+    "title": "你的名字。",
+    "movieId": "2131946444141395970",
+    "screeningId": "2133355776598908930",
+    "hall": "精品影厅1",
+    "startTime": "2026-12-26T22:00:00+08:00",
+    "price": "39.90",
+    "status": "ON_SALE",
+    "canPurchase": true,
+    "availableSeats": 32
+  },
+  {
+    "title": "疯狂动物城",
+    "movieId": "2131946444338528257",
+    "screeningId": "2133355776930258945",
+    "hall": "精品影厅2",
+    "startTime": "2026-12-26T22:00:00+08:00",
+    "price": "39.90",
+    "status": "ON_SALE",
+    "canPurchase": true,
+    "availableSeats": 32
+  }
+]
