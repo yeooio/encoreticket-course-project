@@ -25,6 +25,16 @@ for row,(name,role) in zip(rows[1:],roles):
   for p in ps[1:]:settext(p,'')
 for p in r.xpath('//w:body/w:p',namespaces=ns):
  t=''.join(p.xpath('.//w:t/text()',namespaces=ns))
+ if t.startswith('题目：'):
+  pr=p.find('w:pPr',ns)
+  if pr is None:pr=E.SubElement(p,'{'+ns['w']+'}pPr')
+  for e in pr.findall('w:ind',ns):pr.remove(e)
+  jc=pr.find('w:jc',ns)
+  if jc is None:jc=E.SubElement(pr,'{'+ns['w']+'}jc')
+  jc.set('{'+ns['w']+'}val','center')
+  for e in reversed(p.xpath('.//w:t',namespaces=ns)):
+   e.text=(e.text or '').rstrip()
+   if e.text:break
  if t=='小组成员得分：':settext(p,'第16组小组成员及分工（得分由教师填写）：')
  if t.startswith('已支付订单、有效票券及退款结果见'):
   settext(p,'已支付订单、有效票券及退款结果见图 4-12 至图 4-14。报告页面截图为2026年12月13日采集的真实测试记录，主要使用12月14日放映场次；支付成功和有效票券截图采集于退款之前，退款结果和作废票券截图采集于退款之后。页面样式在测试后作过统一调整，部分过程截图保留测试时的外观。12月25日答辩演示另使用已准备的12月25日晚间及26日场次，历史截图日期不作改写。')
